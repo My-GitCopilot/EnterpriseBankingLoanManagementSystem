@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="src/EnterpriseBanking.Api/EnterpriseBanking.Api.csproj" Id="d532196d-87b5-4c25-8f65-1629ae2548b9" />
+  <Project Path="src/EnterpriseBanking.Application/EnterpriseBanking.Application.csproj" Id="522f4a88-0b72-4fdc-a3ff-c3e99379a7aa" />
+  <Project Path="src/EnterpriseBanking.Domain/EnterpriseBanking.Domain.csproj" Id="fa14b6ff-19a3-41d0-ad90-ac486db41d7b" />
+  <Project Path="src/EnterpriseBanking.Infrastructure/EnterpriseBanking.Infrastructure.csproj" Id="61fc7bbc-484b-4923-a3bb-a1591e37e585" />
+  <Project Path="src/EnterpriseBanking.Shared/EnterpriseBanking.Shared.csproj" Id="d5ad845f-217c-4d5b-80e9-853eb43c36a0" />
+  <Project Path="tests/EnterpriseBanking.Tests/EnterpriseBanking.Tests.csproj" Id="b2046e59-6e8c-4a8a-b05a-340ceba51034" />
+</Solution>

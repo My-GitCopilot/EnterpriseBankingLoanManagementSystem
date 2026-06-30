@@ -1,0 +1,166 @@
+###############################################################
+# Enterprise Banking Loan Management System
+# .editorconfig
+#
+# Purpose:
+#   Enforce consistent coding style across the solution.
+#
+# Documentation:
+#   https://learn.microsoft.com/dotnet/fundamentals/code-analysis/code-style-rule-options
+###############################################################
+
+# Indicates that this is the top-most EditorConfig file.
+# EditorConfig will stop searching parent folders.
+root = true
+
+###############################################################
+# General File Rules
+###############################################################
+
+[*]
+
+# Use UTF-8 encoding for all files.
+charset = utf-8
+
+# Use Windows line endings (CRLF).
+# If your team works on Linux/macOS, use 'lf' instead.
+end_of_line = crlf
+
+# Use spaces instead of tabs.
+indent_style = space
+
+# Use 4 spaces for indentation.
+indent_size = 4
+
+# Ensure every file ends with a blank line.
+insert_final_newline = true
+
+# Remove unnecessary spaces at the end of each line.
+trim_trailing_whitespace = true
+
+###############################################################
+# C# Rules
+###############################################################
+
+[*.cs]
+
+###############################################################
+# Using Directives
+###############################################################
+
+# Place 'System' namespaces before other namespaces.
+#
+# Correct:
+#
+# using System;
+# using Microsoft.AspNetCore.Mvc;
+# using EnterpriseBanking.Application;
+#
+dotnet_sort_system_directives_first = true
+
+###############################################################
+# Braces
+###############################################################
+
+# Always require braces.
+#
+# Incorrect:
+#
+# if (isValid)
+#     Save();
+#
+# Correct:
+#
+# if (isValid)
+# {
+#     Save();
+# }
+#
+# "error" means the build will fail when
+# TreatWarningsAsErrors=true.
+#
+csharp_prefer_braces = true:error
+
+###############################################################
+# Opening Braces
+###############################################################
+
+# Opening brace should be on a new line.
+#
+# Correct:
+#
+# public class Customer
+# {
+# }
+#
+csharp_new_line_before_open_brace = all
+
+###############################################################
+# Namespace Style
+###############################################################
+
+# Use file-scoped namespaces.
+#
+# Incorrect:
+#
+# namespace EnterpriseBanking.Api
+# {
+# }
+#
+# Correct:
+#
+# namespace EnterpriseBanking.Api;
+#
+csharp_style_namespace_declarations = file_scoped:error
+
+###############################################################
+# var Usage
+###############################################################
+
+
+
+# Allow var when the type is obvious.
+csharp_style_var_when_type_is_apparent = true:suggestion
+
+
+
+###############################################################
+# Expression-bodied Members
+###############################################################
+
+# Prefer normal method bodies.
+#
+# Incorrect:
+#
+# public string GetName() => _name;
+#
+# Correct:
+#
+# public string GetName()
+# {
+#     return _name;
+# }
+#
+csharp_style_expression_bodied_methods = false
+
+# Prefer normal property syntax.
+#
+csharp_style_expression_bodied_properties = false
+
+###############################################################
+# Accessibility
+###############################################################
+
+# Require explicit accessibility modifiers.
+#
+# Good:
+# public class Customer
+#
+# Bad:
+# class Customer
+#
+dotnet_style_require_accessibility_modifiers = always:warning
+
+###############################################################
+# End of File
+###############################################################
